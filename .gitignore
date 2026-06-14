@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime data
+data/browser_context/
+data/applied_jobs.db
+data/logs/
+!data/.gitkeep
+
+# Config (user-specific)
+config/config.yaml
+!config/config.example.yaml
+!config/selectors.yaml
+
+# Tools
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,68 @@
+# Boss直聘自动求职机器人 — 配置文件示例
+# 复制此文件为 config.yaml 后修改
+
+# ========== 浏览器配置 ==========
+browser:
+  headless: false              # 是否无头模式（首次登录必须 false）
+  slow_mo: 100                 # 操作间隔（毫秒），调试时加大此值
+  viewport_width: 1920
+  viewport_height: 1080
+  user_data_dir: "data/browser_context"  # 浏览器持久化数据目录
+
+# ========== 搜索条件 ==========
+search:
+  # 基础条件（必填）
+  keywords:
+    - "Python开发"
+    - "后端开发"
+  cities:
+    - "北京"
+
+  # 薪资范围（单位：元/月）
+  salary_min: 15000
+  salary_max: 30000
+  include_salary_negotiable: true   # 是否包含"面议"岗位
+
+  # 经验要求（可选）：不限 / 应届 / 1-3年 / 3-5年 / 5-10年 / 10年以上
+  experience: "3-5年"
+
+  # 学历要求（可选）：不限 / 大专 / 本科 / 硕士 / 博士
+  education: "本科"
+
+  # 岗位类型（可选）：全职 / 兼职 / 实习
+  job_type: "全职"
+
+  # 公司规模（可选）
+  company_size_min: 100
+  company_size_max: null            # null = 不限
+
+  # 公司融资阶段（可选，注释掉则不筛选）
+  # funding_stages:
+  #   - "已上市"
+  #   - "D轮及以上"
+  #   - "不需要融资"
+
+  # 排除条件
+  exclude_keywords:
+    - "外包"
+    - "驻场"
+  exclude_companies: []
+
+# ========== 投递策略 ==========
+apply:
+  my_name: "你的名字"
+  experience: "5年"
+  max_daily: 50                    # 每日投递上限
+  interval_min: 15                 # 操作间隔最小值（秒）
+  interval_max: 45                 # 操作间隔最大值（秒）
+  page_stay_min: 3                 # 页面停留最小值（秒）
+  page_stay_max: 8                 # 页面停留最大值（秒）
+  rest_after: 10                   # 连续投递 N 次后休息
+  rest_duration_min: 5             # 休息时长最小值（分钟）
+  rest_duration_max: 15            # 休息时长最大值（分钟）
+
+  # 招呼语模板（随机选择一个）
+  greeting_templates:
+    - "您好，我对贵司的{position}岗位很感兴趣，我有{experience}相关经验，希望能有机会进一步了解。"
+    - "您好{boss_name}，看到贵司在招{position}，我有相关经验，期待与您交流。"
+    - "您好，我是{my_name}，{experience}经验，对贵司{position}岗位很感兴趣，方便聊聊吗？"

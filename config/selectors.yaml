@@ -1,0 +1,56 @@
+# Boss直聘页面元素选择器
+# 页面变更时只改这里，不改代码
+# 选择器优先级：data-testid > ARIA role > CSS > XPath
+# 更新日期：2026-06-14（基于实际页面探查）
+
+# ========== 登录页面 ==========
+login:
+  login_button: ".header-login-btn"           # "登录/注册"按钮（首页可见）
+  qr_code: ".qrcodeimg-box img"              # 二维码图片容器
+  qr_expired: ".qrcode-tip"                   # 二维码过期提示
+  login_success_indicator: ".user-nav"         # 登录成功后的导航栏
+  scan_link: ".link-scan"                      # "扫码登录"链接
+  sign_form: ".sign-form"                      # 登录表单
+  sign_scan: ".sign-form.sign-scan"            # 扫码登录表单
+  phone_input: "input.ipt-phone[name='phone']" # 手机号输入框
+  sms_input: "input.ipt-sms[name='phoneCode']" # 验证码输入框
+  sms_button: ".btn-sms"                       # 发送验证码按钮
+  submit_button: "button[type='submit'].btn"   # 登录提交按钮
+
+# ========== 弹窗 ==========
+popup:
+  close_button: ".close-btn"                   # 通用关闭按钮
+  resume_prompt: ".resume-complete-dialog"     # 完善简历弹窗
+  ad_popup: ".activity-popup"                  # 活动广告弹窗
+
+# ========== 搜索页面 ==========
+search:
+  search_input: "input.ipt-search[name='query']"  # 搜索框
+  search_button: ".btn.btn-search"                 # 搜索按钮
+
+# ========== 搜索结果页 ==========
+search_results:
+  job_card: ".job-card-wrapper"                # 职位卡片
+  job_name: ".job-name"                        # 职位名称
+  company_name: ".company-name"                # 公司名称
+  salary: ".salary"                            # 薪资文本
+  job_link: ".job-card-left a"                 # 职位详情链接
+  boss_name: ".boss-name"                      # Boss 称呼
+  next_page: ".ui-icon-arrow-right"            # 下一页按钮
+  no_result: ".empty-result"                   # 无结果提示
+
+# ========== 职位详情页 ==========
+detail:
+  chat_button: ".btn-startchat"                # "立即沟通"按钮
+  boss_name: ".boss-name"                      # Boss 称呼
+  job_description: ".job-detail-section"       # 职位描述
+
+# ========== 聊天页面 ==========
+chat:
+  chat_input: ".chat-conversation .input-area textarea"  # 消息输入框
+  send_button: ".chat-conversation .send-btn"            # 发送按钮
+
+# ========== 验证码 ==========
+captcha:
+  container: ".captcha-verify-container"       # 验证码容器（占位符，首次运行需确认）
+  slider: ".captcha-slider"                    # 滑块验证码
